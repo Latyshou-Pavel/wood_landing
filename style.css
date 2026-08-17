@@ -810,6 +810,11 @@ img {
    Адаптивность (Медиазапросы)
    ========================================================================== */
 @media (max-width: 768px) {
+    .header {
+        position: static;
+        box-shadow: none;
+    }
+
     .header__container {
         flex-direction: column;
         align-items: flex-start;
